@@ -1,0 +1,101 @@
+cd ~/Desktop/finley-api
+nano index.js
+cd ~/Desktop/finley-api
+nano index.js
+const express = require("express");
+const cors = require("cors");
+const bodyParser = require("body-parser");
+
+const app = express();
+const port = 3000;
+
+app.use(cors());
+app.use(bodyParser.json());
+
+app.get("/", (req, res) => {
+  res.send("Finley API is running");
+});
+
+app.post("/message", (req, res) => {
+  const { name } = req.body;
+  res.json({ reply: `Hello ${name}, welcome to Finley Pro!` });
+});
+
+app.listen(port, () => {
+  console.log(`Server running on http://localhost:${port}`);
+});
+const express = require('express');
+const cors = require('cors');
+const bodyParser = require('body-parser');
+
+const app = express();
+const port = 3000;
+
+app.use(cors());
+app.use(bodyParser.json());
+
+app.get('/', (req, res) => {
+    res.send("Finley API is running");
+});
+
+app.post('/message', (req, res) => {
+    const { name } = req.body;
+    res.json({ reply: `Hello ${name}, welcome to Finley Pro!` });
+});
+
+app.listen(port, () => {
+    console.log(`Server running on http://localhost:${port}`);
+});const express = require('express');
+const cors = require('cors');
+const bodyParser = require('body-parser');
+
+const app = express();
+const port = 3000;
+
+app.use(cors());
+app.use(bodyParser.json());
+
+app.get('/', (req, res) => {
+    res.send("Finley API is running");
+});
+
+app.post('/message', (req, res) => {
+    const { name } = req.body;
+    res.json({ reply: `Hello ${name}, welcome to Finley Pro!` });
+});
+
+app.listen(port, () => {
+    console.log(`Server running on http://localhost:${port}`);
+});const express = require('express');
+const cors = require('cors');
+const bodyParser = require('body-parser');
+
+const app = express();
+const express = require('express');
+const cors = require('cors');
+const bodyParser = require('body-parser');
+
+const app = express();
+const port = 3000;
+
+// Middleware
+app.use(cors());
+app.use(bodyParser.json());
+
+// Test route
+app.get('/', (req, res) => {
+  res.send('Finley API is running');
+});
+
+// Simple demo route
+app.post('/message', (req, res) => {
+  const { name } = req.body;
+  res.json({ reply: `Hello ${name}, welcome to Finley Pro!` });
+});
+
+// Start server
+app.listen(port, () => {
+  console.log(`Server running on http://localhost:${port}`);cd ~/Desktop/finley-api
+npm init -y
+npm install express cors body-parser
+node index.js
